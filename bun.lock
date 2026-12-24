@@ -7,7 +7,7 @@
       "devDependencies": {
         "@eslint/js": "^9",
         "@sudobility/configs": "^0.0.91",
-        "@sudobility/di": "^1.5.91",
+        "@sudobility/di": "^1.5.92",
         "@sudobility/mail_box_types": "^1.0.41",
         "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": "~5.104.5",
@@ -34,7 +34,7 @@
       },
       "peerDependencies": {
         "@sudobility/configs": "^0.0.91",
-        "@sudobility/di": "^1.5.91",
+        "@sudobility/di": "^1.5.92",
         "@sudobility/mail_box_types": "^1.0.41",
         "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": ">=5.0.0",
@@ -309,7 +309,7 @@
 
     "@sudobility/configs": ["@sudobility/configs@0.0.91", "https://npm.pkg.github.com/download/@sudobility/configs/0.0.91/6d80693f101e945d1d59812fe419690441d1ac42", { "peerDependencies": { "@sudobility/types": "^1.11.3" } }, "sha512-wiskumR8izEaH70Ue9kYKC+LmvdkcT7kCZg8zJwSK3inPQQHn7euorfy+kIjI1TZiMmGja7UJMYs9/H77SXDdg=="],
 
-    "@sudobility/di": ["@sudobility/di@1.5.91", "https://npm.pkg.github.com/download/@sudobility/di/1.5.91/5bdccb64b98d44119f84f0148e2a8c36a0d2e03a", { "peerDependencies": { "@notifee/react-native": ">=7.0.0", "@react-native-async-storage/async-storage": ">=1.19.0", "@react-native-community/netinfo": ">=9.0.0", "@react-native-firebase/analytics": ">=18.0.0", "@react-native-firebase/app": ">=18.0.0", "@react-native-firebase/messaging": ">=18.0.0", "@sudobility/types": "^1.11.2", "firebase": ">=11.0.0", "react": ">=18.0.0", "react-native": ">=0.70.0" } }, "sha512-9iC5Ug9SiO4bm+RvuvhHRu1WaxWb1XMkM0atsSdshTD3lh4DHZqWuTa7khScWwljaiuV7E/8YRVnxIkHoz2+aQ=="],
+    "@sudobility/di": ["@sudobility/di@1.5.92", "https://npm.pkg.github.com/download/@sudobility/di/1.5.92/1823a97dff47af21df45b7d1a89c22894605ba49", { "peerDependencies": { "@notifee/react-native": ">=7.0.0", "@react-native-async-storage/async-storage": ">=1.19.0", "@react-native-community/netinfo": ">=9.0.0", "@react-native-firebase/analytics": ">=18.0.0", "@react-native-firebase/app": ">=18.0.0", "@react-native-firebase/messaging": ">=18.0.0", "@sudobility/types": "^1.11.3", "firebase": ">=11.0.0", "react": ">=18.0.0", "react-native": ">=0.70.0" } }, "sha512-k/vW6Ih1ZXfy7hTk2o1SDl7B5uM/AK9ITrDwpazc9ioV5VK62zfUwXUCSUuYnSUTHUlv73lcrBzEe2vn5KIwSw=="],
 
     "@sudobility/mail_box_types": ["@sudobility/mail_box_types@1.0.41", "https://npm.pkg.github.com/download/@sudobility/mail_box_types/1.0.41/126abef9302575e3b50882778b900279ca594244", { "peerDependencies": { "@sudobility/types": "^1.11.3" } }, "sha512-oDOMqjU2ew2Bsmqtq+ZhFT7ZpVKi4LKy1Dq/Bjpp/bazzTAlyTU7tcEGn1hsELk3CYJFVxjS2PFAvsS92BZSsQ=="],
 
