@@ -1,6 +1,6 @@
 {
   "name": "@sudobility/indexer_client",
-  "version": "0.0.170",
+  "version": "0.0.171",
   "description": "React and React Native compatible client library for blockchain mail indexer API with TypeScript support",
   "type": "module",
   "main": "dist/index.js",
@@ -47,11 +47,11 @@
     "@sudobility/types": "^1.11.3",
     "@tanstack/react-query": ">=5.0.0",
     "react": ">=18.0.0",
-    "@sudobility/configs": "^0.0.91"
+    "@sudobility/configs": ">=0.0.91"
   },
   "devDependencies": {
     "@eslint/js": "^9",
-    "@sudobility/configs": "^0.0.91",
+    "@sudobility/configs": ">=0.0.91",
     "@sudobility/di": "^1.5.92",
     "@sudobility/mail_box_types": "^1.0.41",
     "@sudobility/types": "^1.11.3",
